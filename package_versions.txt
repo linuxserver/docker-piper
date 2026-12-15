@@ -29,7 +29,7 @@ dirmngr                        2.4.8-4ubuntu3.1                       deb
 dpkg                           1.23.7ubuntu1                          deb                         
 e2fsprogs                      1.47.2-3ubuntu4                        deb                         
 findutils                      4.10.0-3build2                         deb                         
-flatbuffers                    25.12.19                               python                      
+flatbuffers                    26.12.11                               python                      
 gcc-16-base                    16-20260322-1ubuntu1                   deb                         
 github.com/GehirnInc/crypt     v0.0.0-20230320061759-8cc1b52080c5     go-module                   
 github.com/canonical/go-flags  v0.0.0-20230403090104-105d09a091b8     go-module                   
